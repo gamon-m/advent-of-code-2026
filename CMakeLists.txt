@@ -9,7 +9,7 @@ project("advent-of-code" LANGUAGES CXX)
 set(CMAKE_CXX_STANDARD 23)
 
 # Switch the day by editing this variable
-set(DAY "01")
+set(DAY "02")
 set(TARGET "day${DAY}")
 
 set(ROOT "${CMAKE_CURRENT_SOURCE_DIR}")
